@@ -1,0 +1,93 @@
+/* 아름다운 학원 프리미엄 스타일 시트 */
+:root {
+    --primary-blue: #4a90e2;
+    --soft-mint: #e0f2f1;
+    --pale-blue: #f0f7ff;
+    --text-dark: #333;
+    --text-light: #666;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    /* 수채화 느낌의 부드러운 배경색 */
+    background: linear-gradient(135deg, var(--soft-mint) 0%, var(--pale-blue) 100%);
+    background-attachment: fixed;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+}
+
+.hero {
+    padding: 100px 10%;
+    text-align: center;
+    background: url('background.jpg') no-repeat center center;
+    /* AI가 생성한 이미지가 있다면 파일명 확인 필요 */
+    background-size: cover;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--primary-blue);
+}
+
+.section-title {
+    text-align: center;
+    margin: 50px 0;
+    font-size: 2rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: var(--primary-blue);
+    margin: 10px auto;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 카드 스타일 (선생님 소개 등) */
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: var(--primary-blue);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+}
